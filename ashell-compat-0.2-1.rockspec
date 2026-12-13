@@ -1,7 +1,7 @@
 package = "ashell-compat"
 version = "0.2-1"
 source = {
-   url = "git+https://github.com/<tu-usuario>/shellrocks.git",
+   url = "git+https://github.com/jox123e/shellrocks.git",
    tag = "v0.2.0",
 }
 description = {
@@ -11,7 +11,7 @@ Reemplazos escritos en Lua puro (usando curl, sqlite3 y comandos de a-Shell) de 
 son C: socket.http, ssl.https, lfs, lsqlite3, cjson, ltn12, mime, ademas de crypto, base64 y shell.
 Incluye dkjson 2.5 de David Kolf (MIT), con su aviso de licencia intacto.
 Instalar en un arbol limpio, o con --force si ya tienes estos archivos.]],
-   homepage = "https://github.com/<tu-usuario>/shellrocks",
+   homepage = "https://github.com/jox123e/shellrocks",
    license = "MIT",
 }
 dependencies = { "lua >= 5.3" }
