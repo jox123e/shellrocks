@@ -15,7 +15,7 @@ descargar rocks de Lua puro y copiar sus módulos a una carpeta de tu `~/Documen
 
 ```sh
 cd ~/Documents/usr            # o la carpeta que quieras como árbol de módulos
-curl -L -o shellrocks.lua https://raw.githubusercontent.com/<tu-usuario>/shellrocks/main/shellrocks.lua
+curl -L -o shellrocks.lua https://raw.githubusercontent.com/jox123e/shellrocks/main/shellrocks.lua
 lua shellrocks.lua doctor     # revisa curl, tar, unzip, escritura y red
 ```
 
@@ -50,7 +50,7 @@ La carpeta `compat/` trae emulaciones en Lua puro de `socket.http`, `ssl.https`,
 si ya tienes esos archivos):
 
 ```sh
-lua shellrocks.lua install https://raw.githubusercontent.com/<tu-usuario>/shellrocks/main/rocks/ashell-compat-0.2-1.rockspec
+lua shellrocks.lua install https://raw.githubusercontent.com/jox123e/shellrocks/main/rocks/ashell-compat-0.2-1.rockspec
 ```
 
 Incluye `dkjson` 2.5 de David Kolf (MIT), con su aviso de licencia intacto.
