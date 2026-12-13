@@ -2,7 +2,7 @@ package = "ashell-compat"
 version = "0.2-1"
 source = {
    url = "git+https://github.com/jox123e/shellrocks.git",
-   tag = "v0.2.0",
+   branch = "main",
 }
 description = {
    summary = "Emulaciones en Lua puro de socket, lfs, lsqlite3, cjson, crypto y mas para a-Shell",
